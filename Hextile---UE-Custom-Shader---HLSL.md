@@ -17,6 +17,3 @@ https://github.com/mmikk/hextile-demo
 ## Screenshots
 ![Material](https://raw.githubusercontent.com/proceduralit/PI_Sandbox/main/Docs/Hextile/ht01.png)
 ![Material](https://raw.githubusercontent.com/proceduralit/PI_Sandbox/main/Docs/Hextile/ht02.png)
-
-## 
-I have used https://readme.so/ for generating this README
