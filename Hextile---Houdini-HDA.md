@@ -6,7 +6,7 @@ https://youtu.be/nxI-YzFaLNo
 ## Location
 /Houdini/hda/mohsen.hextilelib.1.0.hdalc
 
-# Hextile - UE Custom Shader - HLSL
+# Hextile - Houdini HDA
 Hextile is a method for avoiding repetition when tiling textures.
 The original code has been developed by mmikk and I just implemented it in Houdini and [UnrealEngine](https://github.com/proceduralit/PI_Sandbox/wiki/Hextile---UE-Custom-Shader---HLSL).
 
