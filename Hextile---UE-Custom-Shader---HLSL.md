@@ -4,6 +4,8 @@
 
 https://www.youtube.com/watch?v=ut0e8VneEJE
 
+[PI_Sandbox](https://github.com/proceduralit/PI_Sandbox)/[Content](https://github.com/proceduralit/PI_Sandbox/tree/main/Content)/Hextile/
+
 # Hextile - UE Custom Shader - HLSL
 
 Hextile is a method for avoiding repetition when tiling textures.
