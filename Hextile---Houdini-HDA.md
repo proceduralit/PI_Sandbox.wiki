@@ -8,7 +8,7 @@ https://youtu.be/nxI-YzFaLNo
 
 # Hextile - UE Custom Shader - HLSL
 Hextile is a method for avoiding repetition when tiling textures.
-The original code has been developed by mmikk and I just implemented it in Houdini and UnrealEngine.
+The original code has been developed by mmikk and I just implemented it in Houdini and [UnrealEngine](https://github.com/proceduralit/PI_Sandbox/wiki/Hextile---UE-Custom-Shader---HLSL).
 
 
 Original Code:
