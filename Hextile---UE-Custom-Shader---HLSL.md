@@ -4,7 +4,8 @@
 
 https://www.youtube.com/watch?v=ut0e8VneEJE
 
-[PI_Sandbox](https://github.com/proceduralit/PI_Sandbox)/[Content](https://github.com/proceduralit/PI_Sandbox/tree/main/Content)/Hextile/
+## Location
+/Content/Hextile/
 
 # Hextile - UE Custom Shader - HLSL
 
