@@ -15,9 +15,11 @@ Original Code:
 https://github.com/mmikk/hextile-demo
 
 ## Screenshots
+### Node Based
+![Material](https://raw.githubusercontent.com/proceduralit/PI_Sandbox/main/Docs/Hextile/nodebased.PNG)
 ### HLSL - v2
 HLSL code has been separated into multiple custom nodes to make it easier to manage and investigate.
 ![Material](https://raw.githubusercontent.com/proceduralit/PI_Sandbox/main/Docs/Hextile/hlsl_v2.PNG)
-HLSL - v1
+### HLSL - v1
 ![Material](https://raw.githubusercontent.com/proceduralit/PI_Sandbox/main/Docs/Hextile/ht01.png)
 ![Material](https://raw.githubusercontent.com/proceduralit/PI_Sandbox/main/Docs/Hextile/ht02.png)
