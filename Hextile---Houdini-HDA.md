@@ -4,7 +4,7 @@
 https://youtu.be/nxI-YzFaLNo
 
 ## Location
-/Houdini/hda/mohsen.hextilelib.1.0.hdalc
+https://github.com/proceduralit/PI_Sandbox/tree/main/Houdini/hda
 
 # Hextile - Houdini HDA
 Hextile is a method for avoiding repetition when tiling textures.
